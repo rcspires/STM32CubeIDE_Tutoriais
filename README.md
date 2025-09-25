@@ -20,31 +20,46 @@ O material foi desenvolvido com foco **didático**, servindo como apoio para ini
 ---
 
 ## 🔑 Criando uma conta ST
-Para instalar o CubeIDE, CubeMX e outros softwares da ST, é necessário ter uma conta no site oficial:  
+Para instalar o CubeIDE, CubeMX e outros softwares da ST, é necessário ter uma conta no site oficial:<br><br>
 
-1. Acesse [STMicroelectronics](https://www.st.com/content/st_com/en.html).
-<br><br>
-<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/18936924-4ca5-4a0b-a36a-919a715cc1f7"/>
-<br><br>
+1. Acesse [STMicroelectronics](https://www.st.com/content/st_com/en.html).<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/18936924-4ca5-4a0b-a36a-919a715cc1f7"/><br><br>
 
-2. Clique no ícone de perfil (canto superior direito).  
-<br>
-<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/cc931f35-23b2-430d-bd75-0fb88248a9b2"/>  
-<br><br>
+2. Clique no ícone de perfil (canto superior direito).<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/cc931f35-23b2-430d-bd75-0fb88248a9b2"/><br><br>
 
-4. Clique em **Create Account**.  
-5. Preencha os dados, aceite os termos e registre-se.  
-6. Valide o e-mail e configure a senha.  
+4. Clique em `Create Account`.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/b5848577-68c4-48e6-9597-a6e83d672aaa" /><br><br>
+
+5. Preencha os dados, aceite os termos e registre-se.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/2a9ba434-d467-4346-b9b2-fda0d78a8075" /><br><br>
+
+6. Valide o e-mail e configure a senha.<br><br>
 
 ---
 
 ## 💻 Instalando o CubeIDE
-1. Entre na sua conta ST.  
-2. Busque por **CubeIDE**.  
-3. Clique em **STM32CubeIDE**.  
-4. Vá até **Get Software** e baixe a versão desejada (latest ou específica).  
-5. Extraia os arquivos e rode o instalador.  
-6. Finalize a instalação.  
+Vamos fazer o download e a instalação do software STM32CubeIDE. Siga os passos:<br><br>
+
+1. Entre na sua conta ST.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/f7673b66-6111-447e-93d1-ea86277ebdf1" /><br><br>
+
+2. Busque por **CubeIDE**.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/763eb608-4692-4297-96eb-9fe49914101e" /><br><br>
+
+3. Clique em `STM32CubeIDE`.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/e719c3b1-80f7-417f-8bf9-8bf997d22522" /><br><br>
+
+4. Vá até **Get Software**, escolha conforme o seu sistema operacional, clique em `Get latest` para baixar a última versão ou clique em **Select version** para baixar uma versão anterior específica. Aceite os termos para fazer o download.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/351fab50-03b4-459a-bf17-5ed838268821" /><br><br>
+
+5. Extraia os arquivos.<br><br>
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/e0b382bb-f448-42c0-a14d-073d6fecd75f" /><br><br>
+
+6. Rode o instalador.<br><br>
+<img width="778" height="606" alt="image" src="https://github.com/user-attachments/assets/161ecc0a-a520-4e05-bca2-e7c4963dfb6b" /><br><br>
+
+7. Finalize a instalação.<br><br>
 
 ---
 
